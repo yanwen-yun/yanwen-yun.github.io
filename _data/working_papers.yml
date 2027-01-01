@@ -1,0 +1,91 @@
+# PAPERS THAT ARE NOT PUBLISHED YET. The site groups them by stage and lists them by year, newest first.
+# Papers from the same year keep the order they have in this file.
+#
+# To add a paper, copy one block, paste it and edit it.
+#   stage:     working  = Working papers
+#              progress = Work in progress
+#              resting  = Resting papers
+#   year:      optional.
+#   coauthors: leave it out if there are none, and for work in progress.
+#   note:      optional label after the title, such as "R&R".
+#   link:      optional web address of a draft. When it is there, the title links to it.
+# If the title is in Chinese, add the *_zh lines too.
+# When a paper is published, delete it here and add it to publications.yml.
+
+# ---- Working papers ----
+
+- stage: working
+  year: 2026
+  title: "Institutional Infrastructure, Changes in Transaction Costs, and Asymmetric Technology Flows"
+  title_zh: "制度性基础设施、交易成本变动与技术要素非对称流动"
+  coauthors: "Ruidong Sun"
+  coauthors_zh: "孙瑞东"
+
+- stage: working
+  year: 2026
+  title: "From Track to Takeoff: Historical Investment–Induced Agglomeration and Persistent Urban Growth"
+  note: "R&R"
+
+- stage: working
+  year: 2025
+  title: "Intergovernmental Cooperation, Regional Technology Market Integration, and Invisible Boundary Effects"
+  title_zh: "府际协作与区域技术市场一体化：兼论隐形边界效应"
+  note: "R&R"
+  coauthors: "Ruidong Sun"
+  coauthors_zh: "孙瑞东"
+
+- stage: working
+  year: 2025
+  title: "Traffic Congestion and Urban Consumption Dynamics: Evidence from China"
+  note: "R&R"
+  coauthors: "Yanxiao Li and Feng Lan"
+
+- stage: working
+  year: 2025
+  title: "College Rebranding: The Impacts of Renaming Reform on Basic Research Output in China"
+  coauthors: "Ruidong Sun"
+
+- stage: working
+  year: 2024
+  title: "The Housing Market Impacts of the Urban Historical Pedestrian Street in China"
+  coauthors: "Shihe Fu and Feng Lan"
+
+- stage: working
+  year: 2024
+  title: "Children’s Care Policy and Inequality: Evidence from a Health Screening Program in Rural China"
+  coauthors: "Hongyu Guan, Wei Shi and Wenjie Wu"
+
+- stage: working
+  year: 2023
+  title: "Peer Socialization and Children’s Health: Evidence from Rural China"
+  coauthors: "Wenjie Wu, Wei Shi and Hongyu Guan"
+
+# ---- Work in progress ----
+
+- stage: progress
+  title: "The Employment Stabilization Effects of the West-to-East Power Transmission Project"
+  title_zh: "西电东送工程的稳就业效应"
+
+- stage: progress
+  title: "The Spatial Diffusion of Key Core Technologies in China and Its Determinants"
+  title_zh: "中国关键核心技术空间扩散及其影响因素研究"
+
+- stage: progress
+  title: "Street Renewal and Neighborhood Dynamics: Evidence from China"
+
+- stage: progress
+  title: "Urban Road Shape and Consumption Industry Growth"
+
+# ---- Resting papers ----
+
+- stage: resting
+  year: 2023
+  title: "Historical Railway Investment, Market Environment, and the Heterogeneity of County-Level Industrial Economic Growth"
+  title_zh: "历史铁路投资、市场环境与县域工业经济增长异质性"
+  coauthors: "Wenjie Wu and Shimeng Liu"
+  coauthors_zh: "武文杰、刘诗濛"
+
+- stage: resting
+  year: 2022
+  title: "Sunlight Exposure Powers Children’s Vision: An Individual Cohort Study from Rural China"
+  coauthors: "Wenjie Wu, Kang Du and Hongyu Guan"

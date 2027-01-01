@@ -1,0 +1,6 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+.DS_Store
+# CV source files stay on this computer: they hold private details and licensed fonts.
+*.zip

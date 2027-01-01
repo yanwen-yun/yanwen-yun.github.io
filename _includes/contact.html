@@ -1,0 +1,9 @@
+{%- assign t = site.data.ui[page.lang] -%}{%- assign me = site.data.profile -%}
+<dl class="contact">
+  <dt>{{ t.email }}</dt>
+  <dd>{% for e in me.emails %}<a href="mailto:{{ e }}">{{ e }}</a>{% unless forloop.last %}<br>{% endunless %}{% endfor %}</dd>
+  <dt>{{ t.office }}</dt>
+  <dd>{% include t.html item=me key="office" %}</dd>
+  <dt>{{ t.profiles }}</dt>
+  <dd>{% for l in me.links %}<a href="{% include t.html item=l key="url" %}">{% include t.html item=l key="label" %}</a>{% unless forloop.last %}<span class="gap"></span>{% endunless %}{% endfor %}</dd>
+</dl>

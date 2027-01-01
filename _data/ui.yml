@@ -1,0 +1,51 @@
+# Menu names, headings and small labels in both languages.
+en:
+  site_title: "Yanwen Yun (员彦文) – Urban and Transport Economics"
+  description: "Yanwen Yun is an associate professor of economics at Xi’an University of Architecture and Technology, working on urban and transport economics in China."
+  switch_to: "中文"
+  skip: "Skip to content"
+  nav: { index: "Home", publications: "Papers", projects: "Projects", talks: "Talks", cv: "CV" }
+  title: { publications: "Papers", projects: "Research and teaching projects", talks: "Talks and conferences", cv: "Curriculum vitae" }
+  news: "News"
+  students: "Prospective students"
+  contact: "Contact"
+  email: "Email"
+  office: "Office"
+  profiles: "Profiles"
+  pub_note: "Underlined titles link to the paper. * marks the corresponding author."
+  working: "Working papers"
+  progress: "Work in progress"
+  articles: "Journal articles"
+  books: "Book"
+  resting: "Resting papers"
+  in_chinese: "In Chinese"
+  project_note: "I am the principal investigator unless a different role is shown."
+  project_group: { research: "Research projects", teaching: "Teaching project" }
+  status: { ongoing: "Ongoing", completed: "Completed" }
+  number: "No."
+  updated: "Last updated"
+zh:
+  site_title: "员彦文 Yanwen Yun – 西安建筑科技大学管理学院"
+  description: "员彦文，西安建筑科技大学管理学院副教授、硕士生导师，主要从事城市与交通经济研究。"
+  switch_to: "English"
+  skip: "跳到正文"
+  nav: { index: "首页", publications: "论文著作", projects: "科研项目", talks: "学术会议", cv: "简历" }
+  title: { publications: "论文著作", projects: "科研与教学项目", talks: "学术报告与会议", cv: "个人简历" }
+  news: "近期动态"
+  students: "招生信息"
+  contact: "联系方式"
+  email: "邮箱"
+  office: "办公室"
+  profiles: "学术主页"
+  pub_note: "点击带下划线的标题可查看原文。* 为通讯作者。"
+  working: "工作论文"
+  progress: "进行中的研究"
+  articles: "期刊论文"
+  books: "著作"
+  resting: "永久工作论文"
+  in_chinese: ""
+  project_note: "除特别注明外，均为主持。"
+  project_group: { research: "科研项目", teaching: "教学项目" }
+  status: { ongoing: "在研", completed: "结题" }
+  number: "编号"
+  updated: "最后更新"

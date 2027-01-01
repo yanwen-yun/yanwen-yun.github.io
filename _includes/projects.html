@@ -1,0 +1,14 @@
+{%- assign t = site.data.ui[page.lang] -%}
+{%- assign projects = site.data.projects | where: "group", include.group | sort: "period" | reverse -%}
+<ul class="rows">
+{%- for p in projects %}
+  <li class="row">
+    <span class="when">{{ p.period }}</span>
+    <div class="what">
+      <p class="title">{% include t.html item=p key="title" %}</p>
+      <p class="by">{% include t.html item=p key="funder" %}{% if p.number %}{% if page.lang == "zh" %}，{% else %}, {% endif %}<span class="nowrap">{{ t.number }} {{ p.number }}</span>{% endif %}</p>
+      <p class="status status--{{ p.status }}">{% if p.role %}{% include t.html item=p key="role" %}, {% endif %}{{ t.status[p.status] }}</p>
+    </div>
+  </li>
+{%- endfor %}
+</ul>

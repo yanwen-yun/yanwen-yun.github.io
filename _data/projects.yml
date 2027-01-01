@@ -1,0 +1,89 @@
+# PROJECTS. Any order works: the site lists them newest first.
+#   group:  research or teaching
+#   status: ongoing or completed
+#   role:   optional. Leave it out when you are the principal investigator (主持).
+
+- group: research
+  period: "2027.01–2028.12"
+  status: ongoing
+  title: "Renewal of Historic and Cultural Districts: Effects on Service Consumption and the Distribution of Welfare"
+  title_zh: "城市历史文化街区更新的服务消费带动效应及其福利分配影响研究"
+  funder: "Shaanxi Province Postdoctoral Research Funding Program"
+  funder_zh: "陕西省博士后科研资助项目"
+
+- group: research
+  period: "2026.01–2028.12"
+  status: ongoing
+  title: "Consumption Proximity within Cities and the Diversified Agglomeration of Consumer Services: Mechanisms, Effects and Policy Responses"
+  title_zh: "城市内消费邻近对生活性服务业多样化集聚的影响：机理、效应与对策"
+  funder: "National Natural Science Foundation of China (NSFC), Young Scientists Fund (Category C)"
+  funder_zh: "国家自然科学基金委，青年科学基金项目（C类）[原青年科学基金项目]"
+  number: "72504217"
+
+- group: research
+  period: "2025.01–2026.12"
+  status: completed
+  title: "Xi’an’s Transport Network and the Development of Consumer Services: Mechanisms and Wellbeing Effects"
+  title_zh: "民生视域下西安市交通网络对消费性服务业发展的影响机理与福祉效应研究"
+  funder: "Natural Science Basic Research Program of Shaanxi Province, Youth Project"
+  funder_zh: "陕西省科技厅，陕西省自然科学基础研究计划青年项目"
+  number: "2025JC-YBQN-1009"
+
+- group: research
+  period: "2024.06–2026.06"
+  status: completed
+  title: "The Impact of Xi’an’s Rail Transit Network on Consumer Industries: Evidence from Multi-Source Big Data"
+  title_zh: "西安市轨道交通网络对消费产业发展的影响研究：基于多源大数据视角"
+  funder: "Joint research program of XAUAT and Xi’an Jianda Urban Planning and Design Institute Co., Ltd., General Project"
+  funder_zh: "西安建筑科技大学与西安建大城市规划设计研究院有限公司合作研究课题一般项目"
+
+- group: research
+  period: "2024.01–2026.01"
+  status: completed
+  title: "Urban Rail Transit and Consumption Vitality: Differentiated Effects and Wellbeing Impacts"
+  title_zh: "城市轨道交通对消费活力的差异化驱动效应及福祉影响研究"
+  funder: "Ministry of Education of China, Humanities and Social Sciences Youth Fund"
+  funder_zh: "教育部社科司，教育部人文社会科学研究青年基金项目"
+  number: "23YJC630221"
+
+- group: research
+  period: "2024.01–2025.12"
+  status: completed
+  title: "Rail Transit and Consumption Vitality in the Xi’an Metropolitan Area: Effects and Optimization Strategies from a Wellbeing Perspective"
+  title_zh: "民生福祉视角下西安都市圈轨道交通对消费活力的驱动效应及优化策略研究"
+  funder: "Social Science Foundation of Shaanxi Province"
+  funder_zh: "陕西省哲学社会科学规划办公室，陕西省社会科学基金项目"
+  number: "2023R019"
+
+- group: research
+  period: "2024.01–2024.12"
+  status: completed
+  title: "Xi’an’s Metro Network and Consumption Vitality: Differentiated Effects and Wellbeing Assessment"
+  title_zh: "西安市地铁网络对消费活力的差异化驱动效应及福祉评估研究"
+  funder: "Education Department of Shaanxi Province, Key Research Base of Philosophy and Social Sciences"
+  funder_zh: "陕西省教育厅哲学社会科学重点研究基地项目"
+  number: "23JZ040"
+
+- group: teaching
+  period: "2025.12–2027.12"
+  status: ongoing
+  title: "“Three Hundreds” Graduate Education Program: Graduate Course Development"
+  title_zh: "2025年校级研究生“三百计划”项目"
+  funder: "Xi’an University of Architecture and Technology"
+  funder_zh: "西安建筑科技大学"
+
+- group: research
+  period: "2022.06–2023.06"
+  status: completed
+  title: "Transport Network Accessibility and Regional Economic Development: Evidence from the Pre-1980 Railway Network"
+  title_zh: "交通网络可达性对区域经济发展的影响机制：基于1980年前铁路网络的研究"
+  funder: "National Institute of Development and Policy, Southeast University, Young Scholars Program"
+  funder_zh: "东南大学国家发展与政策研究院，青年学者奖助计划项目"
+
+- group: research
+  period: "2021.01–2022.06"
+  status: completed
+  title: "Peer Effects in Myopia among Rural Students and Strategies for Prevention"
+  title_zh: "农村地区学生近视的同辈效应及防控对策研究"
+  funder: "Institute for Economic and Social Research (IESR), Jinan University, Rural Revitalization Doctoral Program"
+  funder_zh: "暨南大学经济与社会研究院，“乡村振兴优博计划”项目"

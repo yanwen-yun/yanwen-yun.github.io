@@ -1,0 +1,30 @@
+---
+layout: default
+---
+{%- assign t = site.data.ui[page.lang] -%}{%- assign me = site.data.profile -%}
+<section class="hero">
+  <div class="hero-id">
+    <h1>{% if page.lang == "zh" %}{{ me.name_zh }}<span lang="en">{{ me.name }}</span>{% else %}{{ me.name }}<span lang="zh-CN">{{ me.name_zh }}</span>{% endif %}</h1>
+    <p class="role"><strong>{% include t.html item=me key="role" %}</strong><br>{% include t.html item=me key="affiliation" %}</p>
+  </div>
+  <img class="hero-photo" src="{{ page.root }}/assets/portrait.jpg" srcset="{{ page.root }}/assets/portrait.jpg 416w, {{ page.root }}/assets/portrait-large.jpg 720w" sizes="(min-width: 820px) 264px, 112px" width="416" height="520" alt="{% include t.html item=me key="name" %}">
+  <div class="hero-bio">
+    {% if page.lang == "zh" %}{{ me.bio_zh | markdownify }}{% else %}{{ me.bio | markdownify }}{% endif %}
+    {% include contact.html %}
+  </div>
+</section>
+
+<section class="split">
+  <h2>{{ t.news }}</h2>
+  <ul class="rows rows--tight">
+  {%- for item in site.data.news %}
+    {%- if page.lang == "zh" %}{% assign line = item.text_zh %}{% else %}{% assign line = item.text %}{% endif %}
+    <li class="row"><span class="when">{{ item.date }}</span><div class="what">{{ line | markdownify }}</div></li>
+  {%- endfor %}
+  </ul>
+</section>
+
+<section class="split">
+  <h2>{{ t.students }}</h2>
+  <p class="lead">{% include t.html item=me key="students" %}</p>
+</section>

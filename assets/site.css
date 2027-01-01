@@ -1,0 +1,132 @@
+/* Everything the site needs is in this folder: no outside fonts, scripts or trackers,
+   so nothing on a page depends on a service that is blocked in mainland China. */
+
+@font-face { font-family: "Barlow"; src: url("fonts/barlow-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("fonts/barlow-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("fonts/barlow-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+
+/* The same files without quote marks, dashes and the middle dot, so that Chinese
+   punctuation such as “ ” and —— is drawn by the Chinese font. */
+@font-face { font-family: "Barlow Mixed"; src: url("fonts/barlow-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+20-7E, U+A0-B6, U+B8-FF, U+2013; }
+@font-face { font-family: "Barlow Mixed"; src: url("fonts/barlow-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+20-7E, U+A0-B6, U+B8-FF, U+2013; }
+@font-face { font-family: "Barlow Mixed"; src: url("fonts/barlow-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; unicode-range: U+20-7E, U+A0-B6, U+B8-FF, U+2013; }
+
+:root {
+  --ink: #15212b;
+  --muted: #53626d;
+  --rule: #d5dee2;
+  --wash: #f1f6f7;
+  --accent: #2cccd3; /* teal of Xi'an Metro Line 4, which stops at the university */
+  --link: #006a74;
+  --date: 8.5rem;    /* width of the date column on every page */
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 106.25%; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { display: flex; flex-direction: column; min-height: 100vh; margin: 0; overflow-x: hidden; background: #fff; color: var(--ink); line-height: 1.55; }
+:lang(en) { font-family: "Barlow", "Helvetica Neue", Arial, sans-serif; }
+:lang(zh) { font-family: "Barlow Mixed", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif; }
+html:lang(zh) { font-size: 100%; text-autospace: normal; }
+html:lang(zh) body { line-height: 1.8; }
+
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2, h3, strong { font-weight: 600; }
+h1, h2 { text-wrap: balance; }
+img { display: block; height: auto; max-width: 100%; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+.wrap { max-width: 68rem; margin: 0 auto; padding: 0 clamp(1.25rem, 4vw, 2.5rem); }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; z-index: 2; background: #fff; padding: 0.5rem 1rem; }
+
+/* ---- Menu: a line with the current page as its station ---- */
+header.site { border-bottom: 1px solid var(--rule); }
+header.site .wrap { display: flex; align-items: center; gap: clamp(1.5rem, 4vw, 3.25rem); }
+.brand { color: var(--ink); font-weight: 600; text-decoration: none; white-space: nowrap; }
+header.site ul { display: flex; gap: clamp(0.9rem, 3vw, 2.25rem); }
+header.site nav a { position: relative; display: block; padding: 1.15rem 0; color: var(--muted); text-decoration: none; white-space: nowrap; }
+header.site nav a:hover { color: var(--ink); }
+header.site nav a[aria-current] { color: var(--ink); font-weight: 600; }
+header.site nav a[aria-current]::after { content: ""; position: absolute; left: 50%; bottom: -8px; width: 15px; height: 15px; margin-left: -7.5px; border: 3px solid var(--ink); border-radius: 50%; background: #fff; }
+.switch { flex: none; margin-left: auto; padding: 0.2rem 0.8rem; border: 1px solid var(--ink); border-radius: 99px; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.switch:hover { background: var(--ink); color: #fff; }
+
+/* ---- Home: name, photo, introduction ---- */
+.hero { display: grid; grid-template-columns: 1fr 264px; grid-template-areas: "id photo" "bio photo"; column-gap: clamp(2rem, 6vw, 5rem); align-items: start; padding: 3.5rem 0 1rem; grid-template-rows: auto 1fr; }
+.hero-id { grid-area: id; }
+.hero-photo { grid-area: photo; width: 264px; border-radius: 4px; }
+.hero-bio { grid-area: bio; max-width: 39rem; }
+.hero h1 { font-size: clamp(2.3rem, 5.4vw, 3.5rem); line-height: 1.08; letter-spacing: -0.015em; }
+.hero h1 span { margin-left: 0.55em; font-size: 0.46em; font-weight: 400; letter-spacing: 0.04em; color: var(--muted); white-space: nowrap; }
+html:lang(zh) .hero h1 { letter-spacing: 0.06em; }
+html:lang(zh) .hero h1 span { letter-spacing: 0; }
+.role { margin-top: 0.9rem; }
+.hero-bio > p { margin-top: 1.15rem; }
+.contact { display: grid; grid-template-columns: max-content 1fr; gap: 0.3rem 1.5rem; margin-top: 1.6rem; }
+.contact dt { color: var(--muted); }
+.contact a { white-space: nowrap; }
+.gap { display: inline-block; width: 1.25rem; }
+
+/* ---- Home: sections with the heading on the left ---- */
+.split h2, .group h2 { font-size: 1.2rem; line-height: 1.35; }
+.split { display: grid; grid-template-columns: 13rem 1fr; gap: 1rem clamp(1.5rem, 4vw, 3rem); align-items: baseline; padding-top: 3.25rem; }
+.lead { max-width: 42rem; }
+.split .rows { --date: 6.5rem; }
+
+/* ---- Lists: date on the left, entry on the right ---- */
+.row { display: grid; grid-template-columns: var(--date) 1fr; gap: 0 1rem; align-items: baseline; padding: 1.05rem 0 0; }
+.rows--tight .row { padding-top: 0.55rem; }
+.split > .rows > .row:first-child { padding-top: 0; }
+.when { color: var(--muted); font-variant-numeric: tabular-nums; }
+.row--same .when { visibility: hidden; }
+.what { max-width: 44rem; min-width: 0; overflow-wrap: break-word; text-wrap: pretty; }
+.page-publications, .page-talks { --date: 6.5rem; }
+.title { font-weight: 600; line-height: 1.4; }
+.title a { color: inherit; text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 0.24em; }
+.title a:hover { color: var(--link); text-decoration-color: currentColor; }
+.by { color: var(--muted); }
+.by strong { color: var(--ink); }
+.by cite { color: var(--ink); font-style: italic; }
+.by cite:lang(zh) { font-style: normal; }
+.nowrap { white-space: nowrap; }
+.status { color: var(--muted); }
+.status::before { content: ""; display: inline-block; width: 0.62em; height: 0.62em; margin-right: 0.5em; border: 2px solid var(--muted); border-radius: 50%; }
+.status--ongoing { color: var(--link); }
+.status--ongoing::before { border-color: var(--link); background: var(--accent); }
+.tag { margin-left: 0.6rem; padding: 0.05rem 0.55rem; border-radius: 99px; background: #d8f4f5; color: #004b52; white-space: nowrap; }
+.title .tag { margin-left: 0; font-weight: 400; }
+
+/* ---- Other pages ---- */
+main { flex: 1 0 auto; width: 100%; padding-bottom: 4.5rem !important; }
+main > h1 { margin-top: 3rem; font-size: clamp(1.9rem, 4vw, 2.5rem); line-height: 1.15; letter-spacing: -0.01em; }
+.note { margin-top: 0.6rem; color: var(--muted); }
+.files { margin-top: 0.5rem; }
+.files li { padding-top: 0.9rem; }
+.group { padding-top: 2.5rem; }
+.group h2 { padding-bottom: 0.6rem; border-bottom: 1px solid var(--rule); }
+
+footer.site { border-top: 1px solid var(--rule); color: var(--muted); }
+footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 2rem; padding-top: 1.25rem; padding-bottom: 1.75rem; }
+
+/* ---- Phones and narrow windows ---- */
+@media (max-width: 819px) {
+  .hero { grid-template-columns: 1fr 112px; grid-template-areas: "id photo" "bio bio"; column-gap: 1.25rem; padding: 2rem 0 0.5rem; }
+  .hero-photo { width: 112px; }
+  .hero h1 span { display: block; margin: 0.3rem 0 0; }
+  .hero-bio { max-width: none; }
+  .split { grid-template-columns: 1fr; padding-top: 2.5rem; }
+  .split > * { min-width: 0; }
+}
+@media (max-width: 560px) {
+  .row { grid-template-columns: 1fr; }
+  .row--same .when { display: none; }
+}
+@media (max-width: 660px) {
+  header.site .wrap { flex-wrap: wrap; gap: 0 1rem; padding-top: 0.8rem; }
+  header.site nav { order: 1; width: 100%; }
+  header.site ul { justify-content: space-between; gap: 0.5rem; max-width: 24rem; }
+  header.site nav a { padding: 0.8rem 0 0.95rem; }
+  .switch { padding: 0.1rem 0.7rem; }
+}

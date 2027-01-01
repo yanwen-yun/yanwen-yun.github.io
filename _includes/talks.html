@@ -1,0 +1,20 @@
+{%- assign talks = site.data.talks | sort: "start" | reverse -%}
+{%- assign open_year = "" -%}
+{%- for k in talks -%}
+{%- assign year = k.start | slice: 0, 4 -%}
+{%- if year != open_year -%}
+{%- if open_year != "" %}</ul></section>{% endif %}
+<section class="group">
+<h2>{{ year }}</h2>
+<ul class="rows">
+{%- assign open_year = year -%}
+{%- endif %}
+  <li class="row">
+    <span class="when">{% include dates.html start=k.start end=k.end %}</span>
+    <div class="what">
+      <p class="title">{% include t.html item=k key="name" %}</p>
+      <p class="by">{% include t.html item=k key="place" %}{% if k.note %} <span class="tag">{% include t.html item=k key="note" %}</span>{% endif %}</p>
+    </div>
+  </li>
+{%- endfor %}
+</ul></section>

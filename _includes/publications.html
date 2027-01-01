@@ -1,0 +1,19 @@
+{%- comment -%} All papers by year, newest first. {%- endcomment -%}
+{%- assign t = site.data.ui[page.lang] -%}
+{%- assign years = site.data.publications | group_by: "year" | sort: "name" | reverse -%}
+<ul class="rows">
+{%- for y in years -%}
+{%- for p in y.items %}
+  <li class="row{% unless forloop.first %} row--same{% endunless %}">
+    <span class="when">{{ p.year }}</span>
+    <div class="what"{% if page.lang == "zh" and p.title_zh == nil %} lang="en"{% endif %}>
+      <p class="title">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{% include t.html item=p key="title" %}</a>{% else %}{% include t.html item=p key="title" %}{% endif %}</p>
+      {%- capture authors %}{% include t.html item=p key="authors" %}{% endcapture %}
+      <p class="by">{{ authors | replace: "Yun, Y.", "<strong>Yun, Y.</strong>" | replace: "员彦文", "<strong>员彦文</strong>" }}</p>
+      <p class="by"><cite>{% include t.html item=p key="journal" %}</cite>{% if page.lang == "zh" and p.title_zh %}，{% else %}, {% endif %}{% include t.html item=p key="details" %}
+      {%- if page.lang == "en" and p.title_zh %}. {{ t.in_chinese }}: <span lang="zh-CN">{{ p.title_zh }}</span>{% endif %}</p>
+    </div>
+  </li>
+{%- endfor -%}
+{%- endfor %}
+</ul>

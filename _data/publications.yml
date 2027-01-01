@@ -1,0 +1,168 @@
+# JOURNAL ARTICLES. The site lists them by year, newest first.
+# Papers from the same year keep the order they have in this file.
+#
+# To add a paper, copy one block, paste it at the top of the list and edit it.
+#   authors:  put * after a name for the corresponding author. "Yun, Y." is made bold automatically.
+#   doi:      optional. When it is there, the title links to the paper.
+# For a paper written in Chinese, add the *_zh lines too (see the 2024 paper below).
+
+- year: 2026
+  title: "The Economic Effects of Interregional Transport Infrastructure: A Meta-Analysis"
+  authors: "Yun, Y., & Zhang, M."
+  journal: "Transport Policy"
+  details: "190, 104490"
+  doi: "10.1016/j.tranpol.2026.104490"
+
+- year: 2025
+  title: "Asymmetrical Influences of Landscape Compositions on Subjective Wellbeing"
+  authors: "Yun, Y., & Wu, W."
+  journal: "Land Use Policy"
+  details: "158, 107714"
+  doi: "10.1016/j.landusepol.2025.107714"
+
+- year: 2025
+  title: "Re-evaluating the Satisfaction Effects of Rail Transit Accessibility: A Comparison of Local and Network Perspectives"
+  authors: "Yun, Y., & Zhai, J."
+  journal: "Journal of Public Transportation"
+  details: "27, 100131"
+  doi: "10.1016/j.jpubtr.2025.100131"
+
+- year: 2025
+  title: "Toward Consumer City: Subway Network Expansion and Consumption Industry Growth"
+  authors: "Yun, Y., & Li, Y."
+  journal: "China Economic Review"
+  details: "91, 102411"
+  doi: "10.1016/j.chieco.2025.102411"
+
+- year: 2025
+  title: "Decomposing the Impact of TOD on Travel Satisfaction: An Evaluation Using the Node-Place-Design Model"
+  authors: "Zhai, J., & Yun, Y.*"
+  journal: "Case Studies on Transport Policy"
+  details: "21, 101507"
+  doi: "10.1016/j.cstp.2025.101507"
+
+- year: 2025
+  title: "The Geography of Pollution Regulation and Productivity"
+  authors: "Chen, Y., Wu, W., & Yun, Y."
+  journal: "Journal of Environmental Economics and Management"
+  details: "131, 103134"
+  doi: "10.1016/j.jeem.2025.103134"
+
+- year: 2024
+  title: "High-Speed Railway Network, Transaction Costs, and Technology Market Integration"
+  title_zh: "高速铁路网络、交易成本与技术市场一体化"
+  authors: "Yun, Y., & Sun, R."
+  authors_zh: "员彦文，孙瑞东"
+  journal: "Industrial Economics Research"
+  journal_zh: "产业经济研究"
+  details: "2024(6), 128–142"
+  details_zh: "2024(06)：128–142"
+  doi: "10.13269/j.cnki.ier.2024.06.008"
+
+- year: 2023
+  title: "The Geography of Subway Development and Commuting Behavior"
+  authors: "Wu, W., Yun, Y.*, Sun, Y., & Zhang, G."
+  journal: "Tunnelling and Underground Space Technology"
+  details: "133, 104941"
+  doi: "10.1016/j.tust.2022.104941"
+
+- year: 2022
+  title: "Excess Commuting, Rail Access and Subjective Wellbeing"
+  authors: "Wu, W., Sun, R., Yun, Y., Xiao, Y., & Zhu, X."
+  journal: "Transportation Research Part D: Transport and Environment"
+  details: "111, 103440"
+  doi: "10.1016/j.trd.2022.103440"
+
+- year: 2022
+  title: "Building Use-Wellbeing Associations: A Spatial Perspective"
+  authors: "Dong, Z., Yun, Y., Sun, Y., & Wang, F."
+  journal: "Cities"
+  details: "121, 103493"
+  doi: "10.1016/j.cities.2021.103493"
+
+- year: 2022
+  title: "Urban Greenness, Mixed Land-Use, and Life Satisfaction: Evidence from Residential Locations and Workplace Settings in Beijing"
+  authors: "Wu, W., Chen, W. Y., Yun, Y., Wang, F., & Gong, Z."
+  journal: "Landscape and Urban Planning"
+  details: "224, 104428"
+  doi: "10.1016/j.landurbplan.2022.104428"
+
+- year: 2021
+  title: "Travel Satisfaction and Rail Accessibility"
+  authors: "Zhai, J., Wu, W., Yun, Y., Jia, B., Sun, Y., & Wang, Q."
+  journal: "Transportation Research Part D: Transport and Environment"
+  details: "100, 103052"
+  doi: "10.1016/j.trd.2021.103052"
+
+- year: 2021
+  title: "Residential Self-Selection in the Greenness-Wellbeing Connection: A Family Composition Perspective"
+  authors: "Wu, W., Yun, Y., Zhai, J., Sun, Y., Zhang, G., & Wang, R."
+  journal: "Urban Forestry & Urban Greening"
+  details: "59, 127000"
+  doi: "10.1016/j.ufug.2021.127000"
+
+- year: 2020
+  title: "Contextualized Effects of Park Access and Usage on Residential Satisfaction: A Spatial Approach"
+  authors: "Wu, W., Dong, G., Sun, Y., & Yun, Y."
+  journal: "Land Use Policy"
+  details: "94, 104532"
+  doi: "10.1016/j.landusepol.2020.104532"
+
+- year: 2020
+  title: "Greenness, Perceived Pollution Hazards and Subjective Wellbeing: Evidence from China"
+  authors: "Wu, W., Yun, Y., Hu, B., Sun, Y., & Xiao, Y."
+  journal: "Urban Forestry & Urban Greening"
+  details: "56, 126796"
+  doi: "10.1016/j.ufug.2020.126796"
+
+- year: 2020
+  title: "Urban “Land Finance” in China under Institutional Change: The Logic and Path of Its Transformation"
+  title_zh: "制度变革下我国城市“土地财政”的转型逻辑与发展进路"
+  authors: "Wang, Z., Yun, Y., & Wang, L."
+  authors_zh: "王振坡，员彦文，王丽艳"
+  journal: "Study and Practice"
+  journal_zh: "学习与实践"
+  details: "2020(1), 64–74"
+  details_zh: "2020(01)：64–74"
+  doi: "10.19624/j.cnki.cn42-1005/c.2020.01.008"
+
+- year: 2018
+  title: "An Economic Analysis of the Toll-Free Holiday Expressway Policy"
+  title_zh: "以经济学角度探讨节假日高速公路免费通行政策"
+  authors: "Wang, Z., & Yun, Y."
+  authors_zh: "王振坡，员彦文"
+  journal: "City"
+  journal_zh: "城市"
+  details: "2018(9), 51–58"
+  details_zh: "2018(09)：51–58"
+
+- year: 2018
+  title: "Spatial Characteristics and Mechanisms of Intra-Urban Residential Mobility: Evidence from Micro Survey Data in Tianjin"
+  title_zh: "城市内部居住迁移空间特征及其影响机制研究——基于天津市的微观调查数据"
+  authors: "Wang, Z., Yun, Y., & Cheng, H."
+  authors_zh: "王振坡，员彦文，程浩岩"
+  journal: "Urban Development Studies"
+  journal_zh: "城市发展研究"
+  details: "2018, 25(4), 107–115"
+  details_zh: "2018，25(04)：107–115"
+
+- year: 2018
+  title: "A Comprehensive Evaluation of Urban Green Space in the Beijing–Tianjin–Hebei Urban Agglomeration"
+  title_zh: "京津冀城市群城市绿色空间综合评价研究"
+  authors: "Wang, J., Yun, Y., Zhang, X., et al."
+  authors_zh: "王建廷，员彦文，张新洲，等"
+  journal: "Urban and Environmental Studies"
+  journal_zh: "城市与环境研究"
+  details: "2018(1), 55–65"
+  details_zh: "2018(01)：55–65"
+
+- year: 2017
+  title: "Rethinking Urban Housing Policy in China: A Framework for Affordable Housing Development"
+  title_zh: "我国城市住房政策的思路转变：构建可负担住房发展框架"
+  authors: "Wang, Z., Yun, Y., & Wang, L."
+  authors_zh: "王振坡，员彦文，王丽艳"
+  journal: "Study and Practice"
+  journal_zh: "学习与实践"
+  details: "2017(7), 52–60"
+  details_zh: "2017(07)：52–60"
+  doi: "10.19624/j.cnki.cn42-1005/c.2017.07.007"

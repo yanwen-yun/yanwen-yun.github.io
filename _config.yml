@@ -1,0 +1,11 @@
+# Site settings. Your content is in the _data folder, not here.
+# The web address is not set here. GitHub Pages takes it from the account and repository names.
+timezone: Asia/Shanghai
+theme: null
+exclude: [README.md, "*.zip"]
+
+defaults:
+  - scope: { path: "" }
+    values: { lang: en, root: "." }
+  - scope: { path: "zh" }
+    values: { lang: zh, root: ".." }

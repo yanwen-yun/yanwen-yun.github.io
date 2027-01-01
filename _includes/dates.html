@@ -1,0 +1,11 @@
+{%- comment -%} 2026-11-28 to 2026-11-29 becomes "28–29 Nov" or "11.28–29". {%- endcomment -%}
+{%- assign m1 = include.start | date: "%m" -%}{%- assign m2 = include.end | date: "%m" -%}
+{%- if page.lang == "zh" -%}
+{{ include.start | date: "%m.%d" }}{% if include.end %}–{% if m1 == m2 %}{{ include.end | date: "%d" }}{% else %}{{ include.end | date: "%m.%d" }}{% endif %}{% endif %}
+{%- elsif include.end == nil -%}
+{{ include.start | date: "%-d %b" }}
+{%- elsif m1 == m2 -%}
+{{ include.start | date: "%-d" }}–{{ include.end | date: "%-d %b" }}
+{%- else -%}
+{{ include.start | date: "%-d %b" }} – {{ include.end | date: "%-d %b" }}
+{%- endif -%}

@@ -1,0 +1,21 @@
+{%- comment -%} Unpublished papers of one stage (working, progress or resting), by year, newest first. {%- endcomment -%}
+{%- assign papers = site.data.working_papers | where: "stage", include.stage -%}
+{%- assign years = papers | group_by: "year" | sort: "name" | reverse -%}
+<ul class="rows">
+{%- for y in years -%}
+{%- for p in y.items %}
+  <li class="row{% unless forloop.first %} row--same{% endunless %}">
+    <span class="when">{{ p.year }}</span>
+    <div class="what"{% if page.lang == "zh" and p.title_zh == nil %} lang="en"{% endif %}>
+      <p class="title">{% if p.link %}<a href="{{ p.link | escape }}">{% include t.html item=p key="title" %}</a>{% else %}{% include t.html item=p key="title" %}{% endif %}{% if p.note %}&ensp;<span class="tag">{% include t.html item=p key="note" %}</span>{% endif %}</p>
+      {%- if p.coauthors %}
+      <p class="by">{% if page.lang == "zh" and p.title_zh %}与{% include t.html item=p key="coauthors" %}合作{% else %}with {{ p.coauthors | escape }}{% endif %}</p>
+      {%- endif %}
+      {%- if page.lang == "en" and p.title_zh %}
+      <p class="by" lang="zh-CN">{{ p.title_zh | escape }}</p>
+      {%- endif %}
+    </div>
+  </li>
+{%- endfor -%}
+{%- endfor %}
+</ul>

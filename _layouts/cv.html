@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{%- assign t = site.data.ui[page.lang] -%}{%- assign me = site.data.profile -%}
+<h1>{{ t.title.cv }}</h1>
+<ul class="files">
+{%- for f in me.cv_files %}
+  <li><a href="{{ page.root }}/assets/{{ f.file | uri_escape }}">{% include t.html item=f key="label" %}</a></li>
+{%- endfor %}
+</ul>

@@ -1,0 +1,13 @@
+<ul class="rows">
+{%- for b in site.data.books %}
+  <li class="row">
+    <span class="when">{{ b.year }}</span>
+    <div class="what">
+      <p class="title">{% if page.lang == "zh" %}《{{ b.title_zh }}》{% else %}{{ b.title }}{% endif %}</p>
+      <p class="by"><strong>{% include t.html item=b key="authors" %}</strong></p>
+      <p class="by">{% include t.html item=b key="publisher" %}{% if page.lang == "zh" %}，{% else %}. {% endif %}<span class="nowrap">ISBN {{ b.isbn }}</span>
+      {%- if page.lang == "en" %}. {{ site.data.ui.en.in_chinese }}: <span lang="zh-CN">《{{ b.title_zh }}》</span>{% endif %}</p>
+    </div>
+  </li>
+{%- endfor %}
+</ul>

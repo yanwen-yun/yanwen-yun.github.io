@@ -1,0 +1,51 @@
+{%- assign t = site.data.ui[page.lang] -%}
+{%- assign key = page.name | replace: ".html", "" -%}
+{%- if page.lang == "zh" -%}
+{%- assign other_file = "../" | append: page.name -%}{%- assign url_en = page.url | remove_first: "/zh" -%}{%- assign url_zh = page.url -%}
+{%- else -%}
+{%- assign other_file = "zh/" | append: page.name -%}{%- assign url_en = page.url -%}{%- assign url_zh = "/zh" | append: page.url -%}
+{%- endif -%}
+{%- if key == "index" -%}{%- assign title = t.site_title -%}{%- else -%}{%- capture title -%}{{ t.title[key] }} – {% include t.html item=site.data.profile key="name" %}{%- endcapture -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="{% if page.lang == "zh" %}zh-CN{% else %}en{% endif %}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ t.description }}">
+<link rel="canonical" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+<link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}{{ url_en }}">
+<link rel="alternate" hreflang="zh-CN" href="{{ site.url }}{{ site.baseurl }}{{ url_zh }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ t.description }}">
+<meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/portrait.jpg">
+<meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+<link rel="icon" href="{{ page.root }}/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{ page.root }}/assets/site.css">
+</head>
+<body class="page-{{ key }}">
+<a class="skip" href="#main">{{ t.skip }}</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">{% include t.html item=site.data.profile key="name" %}</a>
+    <nav aria-label="{% if page.lang == "zh" %}主导航{% else %}Main{% endif %}">
+      <ul>
+      {%- for item in t.nav %}
+        <li><a href="{{ item[0] }}.html"{% if item[0] == key %} aria-current="page"{% endif %}>{{ item[1] }}</a></li>
+      {%- endfor %}
+      </ul>
+    </nav>
+    <a class="switch" href="{{ other_file }}"{% if page.lang == "zh" %} lang="en" hreflang="en"{% else %} lang="zh-CN" hreflang="zh-CN"{% endif %}>{{ t.switch_to }}</a>
+  </div>
+</header>
+<main id="main" class="wrap">
+{{ content }}
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>{% include t.html item=site.data.profile key="name" %}{% if page.lang == "zh" %}，{% else %}, {% endif %}{% include t.html item=site.data.profile key="affiliation" %}</p>
+    <p>{{ t.updated }} {{ site.time | date: "%Y-%m-%d" }}</p>
+  </div>
+</footer>
+</body>
+</html>

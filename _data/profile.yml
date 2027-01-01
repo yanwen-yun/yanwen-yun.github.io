@@ -1,0 +1,48 @@
+# ABOUT YOU. Lines ending in _zh are shown on the Chinese pages.
+
+name: "Yanwen Yun"
+name_zh: "员彦文"
+role: "Associate Professor of Economics"
+role_zh: "副教授、硕士生导师、经济科学系主任"
+affiliation: "School of Management, Xi’an University of Architecture and Technology (XAUAT)"
+affiliation_zh: "西安建筑科技大学管理学院"
+
+emails: ["yanweny@xauat.edu.cn", "yanweny520@gmail.com"]
+office: "Room 218, West Building, Yanta Campus, Xi’an, China"
+office_zh: "西安建筑科技大学雁塔校区西楼218"
+
+links:
+  - label: "Google Scholar"
+    label_zh: "谷歌学术"
+    url: "https://scholar.google.com/citations?user=zujRRI0AAAAJ&hl=en"
+  - label: "University page"
+    label_zh: "学校教师主页"
+    url: "https://faculty.xauat.edu.cn/yuanyanwen/en/index.htm"
+    url_zh: "https://faculty.xauat.edu.cn/yuanyanwen/zh_CN/index.htm"
+  # - label: "ORCID"
+  #   url: "https://orcid.org/0000-0001-9223-336X"
+
+# CV PAGE: the files visitors can open.
+# To add another file, put the PDF in the assets folder and copy one of these three-line blocks.
+# To replace a CV, put the new PDF in the assets folder under the same name.
+cv_files:
+  - file: "CV_Yanwen_Yun.pdf"
+    label: "CV in English (PDF)"
+    label_zh: "英文简历（PDF）"
+  - file: "CV_Yanwen_Yun_Chinese.pdf"
+    label: "CV in Chinese (PDF)"
+    label_zh: "中文简历（PDF）"
+
+# A blank line starts a new paragraph. *Asterisks* make italics.
+bio: |
+  I work on urban and transport economics, machine learning (AI) and big data, and industrial organization, focusing on how rail transit, amenities and urban renewal affect consumption and wellbeing.
+
+  At XAUAT I head the Department of Economic Sciences and supervise master’s students. I received my PhD in economics from Jinan University in 2022, and was a visiting scholar at Washington State University from October 2025 to October 2026.
+bio_zh: |
+  经济学博士，主要从事城市与交通经济、机器学习（AI）与大数据分析、产业组织等领域的研究，关注轨道交通、便利设施与城市更新对消费和福祉的影响。
+
+  主持国家自然科学基金青年科学基金项目、教育部人文社会科学研究青年基金项目等多项课题，在 *Journal of Environmental Economics and Management*、*China Economic Review*、*Transport Policy* 及《产业经济研究》《城市发展研究》等期刊发表论文，出版独著1部。2025年10月至2026年10月为美国华盛顿州立大学公派访问学者。
+
+
+students: "I supervise master’s students. If you are interested in urban renewal and governance, big-data analysis, or machine learning and AI, you are welcome to write to me."
+students_zh: "欢迎对城市更新与治理、大数据分析、机器学习算法（AI）等领域感兴趣的学生联系！"

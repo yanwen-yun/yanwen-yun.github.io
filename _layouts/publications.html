@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{%- assign t = site.data.ui[page.lang] -%}
+<h1>{{ t.title.publications }}</h1>
+<section class="group"><h2>{{ t.articles }}</h2><p class="note">{{ t.pub_note }}</p>{% include publications.html %}</section>
+<section class="group"><h2>{{ t.working }}</h2>{% include working_papers.html stage="working" %}</section>
+<section class="group"><h2>{{ t.progress }}</h2>{% include working_papers.html stage="progress" %}</section>
+<section class="group"><h2>{{ t.books }}</h2>{% include books.html %}</section>
+<section class="group"><h2>{{ t.resting }}</h2>{% include working_papers.html stage="resting" %}</section>
